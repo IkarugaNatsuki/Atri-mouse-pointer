@@ -1,0 +1,95 @@
+; Atri animated cursor scheme
+; Right-click this file and choose "Install".
+; On Windows 11: right-click -> "Show more options" -> "Install".
+; Copies cursors to %SystemRoot%\Cursors\Atri, registers and applies
+; the "Atri" scheme, then opens Mouse Properties (Pointers tab)
+; immediately via the RunOnce\Setup key, which setupapi executes
+; right after the install finishes. Click OK there to confirm.
+
+[Version]
+signature="$CHICAGO$"
+
+[DefaultInstall]
+CopyFiles = Scheme.Cur
+AddReg    = Scheme.Reg, Scheme.Apply
+
+[DestinationDirs]
+Scheme.Cur = 10,"%CUR_DIR%"
+
+[SourceDisksNames]
+1 = "Atri Cursors"
+
+[SourceDisksFiles]
+Normal.ani      = 1,cursors
+Help.ani        = 1,cursors
+Working.ani     = 1,cursors
+Busy.ani        = 1,cursors
+Precision.ani   = 1,cursors
+Text.ani        = 1,cursors
+Handwriting.ani = 1,cursors
+Unavailable.ani = 1,cursors
+Vertical.ani    = 1,cursors
+Horizontal.ani  = 1,cursors
+Diagonal1.ani   = 1,cursors
+Diagonal2.ani   = 1,cursors
+Move.ani        = 1,cursors
+Alternate.ani   = 1,cursors
+Link.ani        = 1,cursors
+
+[Scheme.Cur]
+Normal.ani
+Help.ani
+Working.ani
+Busy.ani
+Precision.ani
+Text.ani
+Handwriting.ani
+Unavailable.ani
+Vertical.ani
+Horizontal.ani
+Diagonal1.ani
+Diagonal2.ani
+Move.ani
+Alternate.ani
+Link.ani
+
+[Scheme.Reg]
+HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",0x00020000,"%10%\%CUR_DIR%\%pointer%,%10%\%CUR_DIR%\%help%,%10%\%CUR_DIR%\%working%,%10%\%CUR_DIR%\%busy%,%10%\%CUR_DIR%\%precision%,%10%\%CUR_DIR%\%text%,%10%\%CUR_DIR%\%handwriting%,%10%\%CUR_DIR%\%unavailable%,%10%\%CUR_DIR%\%vertical%,%10%\%CUR_DIR%\%horizontal%,%10%\%CUR_DIR%\%diagonal1%,%10%\%CUR_DIR%\%diagonal2%,%10%\%CUR_DIR%\%move%,%10%\%CUR_DIR%\%alternate%,%10%\%CUR_DIR%\%link%,,"
+
+[Scheme.Apply]
+HKCU,"Control Panel\Cursors",,0x00020000,"%SCHEME_NAME%"
+HKCU,"Control Panel\Cursors",Arrow,0x00020000,"%10%\%CUR_DIR%\%pointer%"
+HKCU,"Control Panel\Cursors",Help,0x00020000,"%10%\%CUR_DIR%\%help%"
+HKCU,"Control Panel\Cursors",AppStarting,0x00020000,"%10%\%CUR_DIR%\%working%"
+HKCU,"Control Panel\Cursors",Wait,0x00020000,"%10%\%CUR_DIR%\%busy%"
+HKCU,"Control Panel\Cursors",Crosshair,0x00020000,"%10%\%CUR_DIR%\%precision%"
+HKCU,"Control Panel\Cursors",IBeam,0x00020000,"%10%\%CUR_DIR%\%text%"
+HKCU,"Control Panel\Cursors",NWPen,0x00020000,"%10%\%CUR_DIR%\%handwriting%"
+HKCU,"Control Panel\Cursors",No,0x00020000,"%10%\%CUR_DIR%\%unavailable%"
+HKCU,"Control Panel\Cursors",SizeNS,0x00020000,"%10%\%CUR_DIR%\%vertical%"
+HKCU,"Control Panel\Cursors",SizeWE,0x00020000,"%10%\%CUR_DIR%\%horizontal%"
+HKCU,"Control Panel\Cursors",SizeNWSE,0x00020000,"%10%\%CUR_DIR%\%diagonal1%"
+HKCU,"Control Panel\Cursors",SizeNESW,0x00020000,"%10%\%CUR_DIR%\%diagonal2%"
+HKCU,"Control Panel\Cursors",SizeAll,0x00020000,"%10%\%CUR_DIR%\%move%"
+HKCU,"Control Panel\Cursors",UpArrow,0x00020000,"%10%\%CUR_DIR%\%alternate%"
+HKCU,"Control Panel\Cursors",Hand,0x00020000,"%10%\%CUR_DIR%\%link%"
+HKLM,"SOFTWARE\Microsoft\Windows\CurrentVersion\Runonce\Setup","",0x00000000,"rundll32.exe shell32.dll,Control_RunDLL main.cpl @0,1"
+
+[Strings]
+CUR_DIR     = "Cursors\Atri"
+SCHEME_NAME = "Atri"
+pointer     = "Normal.ani"
+help        = "Help.ani"
+working     = "Working.ani"
+busy        = "Busy.ani"
+precision   = "Precision.ani"
+text        = "Text.ani"
+handwriting = "Handwriting.ani"
+unavailable = "Unavailable.ani"
+vertical    = "Vertical.ani"
+horizontal  = "Horizontal.ani"
+diagonal1   = "Diagonal1.ani"
+diagonal2   = "Diagonal2.ani"
+move        = "Move.ani"
+alternate   = "Alternate.ani"
+link        = "Link.ani"
