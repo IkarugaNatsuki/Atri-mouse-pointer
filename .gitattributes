@@ -1,6 +1,7 @@
 * text=auto
 *.ani binary
 *.exe binary
+*.png binary
 *.inf text
 *.bat text
 *.md text
