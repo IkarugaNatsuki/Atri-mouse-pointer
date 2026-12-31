@@ -1,0 +1,6 @@
+* text=auto
+*.ani binary
+*.exe binary
+*.inf text
+*.bat text
+*.md text
